@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Family-run wild game processing in Gregg County, TX. Deer, hogs, and exotics. Digital cut sheets, no appointment needed.">
+    <title>Caddo Creek Wild Game Processing — Longview, TX</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Season Banner -->
+    <div class="season-banner" id="season-banner"></div>
+
+    <!-- Nav -->
+    <nav class="nav" aria-label="Main navigation">
+        <div class="container nav__inner">
+            <a href="index.html" class="nav__logo" aria-label="Caddo Creek home">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                    <path d="M14 3C11 3 8 6 8 9c0 2 1 3.5 2 5L7 22h4l3-5 3 5h4l-3-8c1-1.5 2-3 2-5 0-3-3-6-6-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                Caddo Creek
+            </a>
+
+            <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav__links" id="nav-links" role="list">
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="cut-sheet.html">Cut Sheet</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cut-sheet.html" class="btn btn--primary">Start a Cut Sheet</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main">
+                <!-- Hero -->
+        <section class="hero" aria-label="Hero">
+            <div class="hero__bg" aria-hidden="true"></div>
+            <div class="container hero__content">
+                <h1 class="hero__heading">Your Deer.<br>Cut Your Way.</h1>
+                <p class="hero__subhead">Family-run wild game processing in Gregg County since 1998. Drop it off, fill out your cut sheet, and we'll text you when it's ready.</p>
+                <div class="hero__ctas">
+                    <a href="cut-sheet.html" class="btn btn--primary">Start Your Cut Sheet</a>
+                    <a href="pricing.html" class="btn btn--secondary hero__btn-secondary">See Pricing</a>
+                </div>
+                <div class="hero__status" id="hero-status" aria-live="polite"></div>
+            </div>
+        </section>
+                <!-- Trust Bar -->
+        <section class="trust-bar" aria-label="By the numbers">
+            <div class="container trust-bar__inner">
+                <div class="trust-bar__stat">
+                    <span class="trust-bar__number" data-target="27">0</span>
+                    <span class="trust-bar__label">Years Running</span>
+                </div>
+                <div class="trust-bar__stat">
+                    <span class="trust-bar__number" data-target="40000" data-suffix="+">0</span>
+                    <span class="trust-bar__label">Deer Processed</span>
+                </div>
+                <div class="trust-bar__stat">
+                    <span class="trust-bar__number" data-prefix="100%" data-static="true">100%</span>
+                    <span class="trust-bar__label">Vacuum Sealed</span>
+                </div>
+            </div>
+        </section>
+                <!-- Services -->
+        <section class="services" aria-labelledby="services-heading">
+            <div class="container">
+                <h2 class="section-heading" id="services-heading">What We Process</h2>
+                <div class="services__grid">
+
+                    <a href="pricing.html#deer" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <path d="M24 8c-3 0-6 3-6 6 0 2 1 4 2 5.5L16 32h5l3-5 3 5h5l-4-12.5c1-1.5 2-3.5 2-5.5 0-3-3-6-6-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        <h3 class="service-card__title">Whole Deer Processing</h3>
+                        <p class="service-card__desc">Full butcher from field dress to vacuum-sealed cuts. Your way, every time.</p>
+                    </a>
+
+                    <a href="pricing.html#specialty" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <rect x="10" y="20" width="28" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 20v-4a8 8 0 0 1 16 0v4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <h3 class="service-card__title">Summer Sausage & Links</h3>
+                        <p class="service-card__desc">Jalapeño-cheese, original, and breakfast links. 25 lb minimum per batch.</p>
+                    </a>
+
+                    <a href="pricing.html#specialty" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <path d="M14 34 Q24 14 34 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M18 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <h3 class="service-card__title">Jerky</h3>
+                        <p class="service-card__desc">Sliced thin, seasoned, slow-dried. Made from your own animal.</p>
+                    </a>
+
+                    <a href="pricing.html#hog" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <ellipse cx="24" cy="26" rx="12" ry="9" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="19" cy="24" r="1.5" fill="currentColor"/>
+                            <circle cx="29" cy="24" r="1.5" fill="currentColor"/>
+                            <path d="M12 26 Q8 20 10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M36 26 Q40 20 38 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <ellipse cx="24" cy="30" rx="4" ry="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <h3 class="service-card__title">Wild Hog</h3>
+                        <p class="service-card__desc">Priced by hanging weight. We take hogs year-round — call ahead for large loads.</p>
+                    </a>
+
+                    <a href="pricing.html#exotics" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <path d="M24 10 L28 20 H38 L30 26 L33 37 L24 31 L15 37 L18 26 L10 20 H20 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        <h3 class="service-card__title">Exotics</h3>
+                        <p class="service-card__desc">Axis, fallow, blackbuck, and more. Call for a quote — every animal is different.</p>
+                    </a>
+
+                    <a href="pricing.html#deer" class="service-card">
+                        <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <path d="M18 38 V20 M30 38 V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M14 20 Q24 10 34 20" stroke="currentColor" stroke-width="2"/>
+                            <path d="M18 26 h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <h3 class="service-card__title">Skinning & Caping</h3>
+                        <p class="service-card__desc">Shoulder mount caping and european mount prep available at drop-off.</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+                <!-- How It Works -->
+        <section class="how-it-works" aria-labelledby="how-heading">
+            <div class="container">
+                <h2 class="section-heading" id="how-heading">How It Works</h2>
+                <ol class="steps" role="list">
+                    <li class="step">
+                        <span class="step__number" aria-hidden="true">01</span>
+                        <h3 class="step__title">Field Dress & Ice It Down</h3>
+                        <p class="step__desc">Get it cold as fast as you can. The quality of your meat starts in the field, not here.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step__number" aria-hidden="true">02</span>
+                        <h3 class="step__title">Drop It Off</h3>
+                        <p class="step__desc">No appointment needed. Pull around back during business hours and we'll get you checked in.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step__number" aria-hidden="true">03</span>
+                        <h3 class="step__title">Fill Out Your Cut Sheet</h3>
+                        <p class="step__desc">Do it from the deer stand before you even get here. <a href="cut-sheet.html" class="steps__link">Start yours now →</a></p>
+                    </li>
+                    <li class="step">
+                        <span class="step__number" aria-hidden="true">04</span>
+                        <h3 class="step__title">We Text You When It's Ready</h3>
+                        <p class="step__desc">You'll get a message when your order is done. Come pick it up at your convenience.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+                <!-- Why Digital Cut Sheet -->
+        <section class="why-digital" aria-labelledby="why-heading">
+            <div class="container why-digital__inner">
+                <div class="why-digital__copy">
+                    <h2 class="section-heading" id="why-heading">Skip the Clipboard</h2>
+                    <p>Most processors hand you a paper form when you pull in. Half the time it gets lost, misread, or filled out wrong in a parking lot.</p>
+                    <p>Fill out your cut sheet from the deer stand — before you ever leave the field. We get your order before you arrive, and your deer gets processed exactly the way you want it.</p>
+                    <ul class="why-digital__list">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" width="20" height="20"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            No paperwork at drop-off
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" width="20" height="20"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Your order saved automatically as you fill it out
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" width="20" height="20"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Confirmation emailed to you instantly
+                        </li>
+                    </ul>
+                    <a href="cut-sheet.html" class="btn btn--primary">Start Your Cut Sheet</a>
+                </div>
+                <div class="why-digital__mock" aria-hidden="true">
+                    <div class="form-mock">
+                        <div class="form-mock__bar"></div>
+                        <div class="form-mock__row form-mock__row--label"></div>
+                        <div class="form-mock__row form-mock__row--input"></div>
+                        <div class="form-mock__row form-mock__row--label"></div>
+                        <div class="form-mock__row form-mock__row--input"></div>
+                        <div class="form-mock__row form-mock__row--label"></div>
+                        <div class="form-mock__options">
+                            <div class="form-mock__chip form-mock__chip--selected"></div>
+                            <div class="form-mock__chip"></div>
+                            <div class="form-mock__chip"></div>
+                        </div>
+                        <div class="form-mock__cta"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                <!-- Testimonials -->
+        <section class="testimonials" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <h2 class="section-heading" id="testimonials-heading">What Hunters Say</h2>
+                <div class="testimonials__grid">
+
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            <p>Been bringing my deer here for twelve years. They never get it wrong. The jalapeño-cheese sausage alone is worth the drive."</p>
+                        </blockquote>
+                        <figcaption>J. Whitaker — Hallsville, TX</figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            <p>Filled out the cut sheet on my phone before I even got back to the truck. Showed up, dropped the deer, and was back on the road in ten minutes."</p>
+                        </blockquote>
+                        <figcaption>R. Tatum — Kilgore, TX</figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            <p>Brought in two hogs and a whitetail the same week. They handled all three without blinking. Vacuum seal on everything was perfect."</p>
+                        </blockquote>
+                        <figcaption>M. Fontenot — Marshall, TX</figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer__inner">
+
+            <div class="footer__brand">
+                <a href="index.html" class="nav__logo footer__logo" aria-label="Caddo Creek home">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                        <path d="M14 3C11 3 8 6 8 9c0 2 1 3.5 2 5L7 22h4l3-5 3 5h4l-3-8c1-1.5 2-3 2-5 0-3-3-6-6-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    Caddo Creek
+                </a>
+                <p class="footer__tagline">Family-run wild game processing.<br>Gregg County, TX since 1998.</p>
+            </div>
+
+            <div class="footer__hours">
+                <h3 class="footer__heading">Hours</h3>
+                <dl class="hours-list">
+                    <dt>Mon – Fri</dt><dd>7am – 6pm</dd>
+                    <dt>Saturday</dt><dd>7am – 4pm</dd>
+                    <dt>Sunday</dt><dd>Closed</dd>
+                </dl>
+                <p class="footer__note">Hours extend during peak season.</p>
+            </div>
+
+            <div class="footer__contact">
+                <h3 class="footer__heading">Find Us</h3>
+                <address>
+                    <p>1247 FM 2011<br>Longview, TX 75604</p>
+                    <a href="tel:+19035550142" class="footer__phone">(903) 555-0142</a>
+                </address>
+            </div>
+
+            <div class="footer__nav">
+                <h3 class="footer__heading">Quick Links</h3>
+                <ul role="list">
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="cut-sheet.html">Cut Sheet</a></li>
+                    <li><a href="about.html">About & FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2025 Caddo Creek Wild Game Processing. Site by <a href="https://jonforrest.dev" target="_blank" rel="noopener">JonForrest</a>.</p>
+        </div>
+    </footer>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
